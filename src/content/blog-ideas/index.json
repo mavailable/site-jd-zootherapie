@@ -2,8 +2,10 @@
   "ideas": [
     {
       "title": "Tout a commencé par une balle",
-      "status": "a-faire",
-      "source": "client"
+      "status": "brouillon",
+      "source": "client",
+      "slug": "tout-a-commence-par-une-balle",
+      "updated_at": "2026-12-08T07:47:17.710Z"
     },
     {
       "title": "Harcèlement scolaire : quand la parole bloque, l'animal prend le relais.",
