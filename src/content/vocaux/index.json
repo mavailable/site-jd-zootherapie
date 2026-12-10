@@ -19,7 +19,13 @@
       ],
       "uploaded_at": "2026-12-10T11:15:11.533Z",
       "source": "whatsapp",
-      "statut": "traite"
+      "statut": "traite",
+      "articles": [
+        {
+          "slug": "mediation-animale-et-tdah-chez-l-enfant-quel-cadre-pour-l-aider-a-participer",
+          "at": "2026-12-10T11:15:53.523Z"
+        }
+      ]
     },
     {
       "id": "jd-zoo-2026-12-08-0846-tout-a-commence-par-une-balle",
