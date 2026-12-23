@@ -389,8 +389,10 @@
     {
       "title": "Avant d'entrer dans la salle : ce que je co-construis avec l'équipe soignante",
       "notes": "Avant chaque séance en EHPAD, IME ou ITEP, j'échange avec les professionnels sur les objectifs et les précautions à prendre. Cet article explique pourquoi ce temps de préparation avec l'équipe fait autant partie du métier que la séance elle-même.",
-      "status": "a-faire",
-      "source": "ai"
+      "status": "brouillon",
+      "source": "ai",
+      "slug": "avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-equipe-soignante",
+      "updated_at": "2026-12-23T09:46:34.893Z"
     },
     {
       "title": "Une équipe à cinq, pas un seul animal : comment Tips, Uxo, Tap-Tap, Gaston et Philippe se complètent",
