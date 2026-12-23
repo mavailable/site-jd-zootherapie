@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "jd-zoo-2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e",
+      "sujet": "Avant d'entrer dans la salle : ce que je co-construis avec l'équipe soignante",
+      "categorie": "idee-article",
+      "categorie_label": "Idée d’article",
+      "attachments": [
+        {
+          "filename": "2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e.opus",
+          "r2_key": "jd-zoo/2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e.opus",
+          "vocal_url": "https://jdzootherapeute.fr/api/vocal-download?k=jd-zoo%2F2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e.opus&e=1800611123&s=11a573da48f7610b8468dc8cd535e83d20e01704f6e95ca67634316105a3cae9",
+          "audio_mime": "audio/ogg",
+          "audio_bytes": 382653
+        }
+      ],
+      "media": [
+        {
+          "filename": "2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e-media.jpg",
+          "r2_key": "jd-zoo/2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e-media.jpg",
+          "vocal_url": "https://jdzootherapeute.fr/api/vocal-download?k=jd-zoo%2F2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e-media.jpg&e=1800611123&s=0c43d7cd9e51a81b1dafc9e5ac3090f17244f4d6fee814e0ee64016a0546be55",
+          "kind": "image",
+          "media_mime": "image/jpeg",
+          "media_bytes": 433352
+        }
+      ],
+      "uploaded_at": "2026-12-23T09:45:25.385Z",
+      "source": "whatsapp",
+      "statut": "traite"
+    },
+    {
       "id": "jd-zoo-2026-12-10-1215-mediation-animale-et-tdah-chez-l-enfant",
       "sujet": "Médiation animale et TDAH chez l’enfant.",
       "categorie": "idee-article",
