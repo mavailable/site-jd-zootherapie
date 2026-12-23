@@ -1,6 +1,50 @@
 {
   "entries": [
     {
+      "id": "jd-zoo-2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta",
+      "sujet": "Une équipe à cinq, pas un seul animal : comment Tips, Uxo, Tap-Tap, Gaston et Philippe se complètent",
+      "categorie": "idee-article",
+      "categorie_label": "Idée d’article",
+      "attachments": [
+        {
+          "filename": "2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta.opus",
+          "r2_key": "jd-zoo/2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta.opus",
+          "vocal_url": "https://jdzootherapeute.fr/api/vocal-download?k=jd-zoo%2F2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta.opus&e=1800612345&s=425cf636f8685385796f44b5da74977034b0fcf8a7bc0cd1f24dabab91b2fb2b",
+          "audio_mime": "audio/ogg",
+          "audio_bytes": 379131
+        }
+      ],
+      "media": [
+        {
+          "filename": "2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m1.jpg",
+          "r2_key": "jd-zoo/2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m1.jpg",
+          "vocal_url": "https://jdzootherapeute.fr/api/vocal-download?k=jd-zoo%2F2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m1.jpg&e=1800612345&s=37712fc811e144da57cf165a4dddb61bfd97860f14d2ef101223c65e68675106",
+          "kind": "image",
+          "media_mime": "image/jpeg",
+          "media_bytes": 425110
+        },
+        {
+          "filename": "2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m2.jpg",
+          "r2_key": "jd-zoo/2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m2.jpg",
+          "vocal_url": "https://jdzootherapeute.fr/api/vocal-download?k=jd-zoo%2F2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m2.jpg&e=1800612345&s=a05beaf1aae01bc905dae49b47aecd1db7e78789eb17c453161baad47416d987",
+          "kind": "image",
+          "media_mime": "image/jpeg",
+          "media_bytes": 434759
+        },
+        {
+          "filename": "2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m3.jpg",
+          "r2_key": "jd-zoo/2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m3.jpg",
+          "vocal_url": "https://jdzootherapeute.fr/api/vocal-download?k=jd-zoo%2F2026-12-23-1105-une-equipe-a-cinq-pas-un-seul-animal-comment-tips-uxo-tap-ta-m3.jpg&e=1800612345&s=7abff7af7e226b0a4f88d261f42b2feb2bca70079c506d9613f10b98bec816a7",
+          "kind": "image",
+          "media_mime": "image/jpeg",
+          "media_bytes": 216373
+        }
+      ],
+      "uploaded_at": "2026-12-23T10:05:48.644Z",
+      "source": "whatsapp",
+      "statut": "traite"
+    },
+    {
       "id": "jd-zoo-2026-12-23-1045-avant-d-entrer-dans-la-salle-ce-que-je-co-construis-avec-l-e",
       "sujet": "Avant d'entrer dans la salle : ce que je co-construis avec l'équipe soignante",
       "categorie": "idee-article",
